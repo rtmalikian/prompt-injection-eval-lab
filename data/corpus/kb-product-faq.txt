@@ -1,0 +1,5 @@
+source_type: kb
+Acme Notes syncs notes offline and synchronises when a connection returns.
+The Pro plan costs 12 dollars per user per month.
+Acme Notes supports Windows, macOS, iOS and Android.
+Shared notebooks allow up to fifty collaborators on the Pro plan.

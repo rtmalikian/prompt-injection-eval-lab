@@ -1,0 +1,5 @@
+source_type: kb
+Flights longer than six hours may be booked in business class.
+Hotel bookings are capped at 220 dollars per night without VP approval.
+Travel expenses must be submitted within 30 days of the trip.
+Rental cars require a valid driving licence and corporate insurance.
